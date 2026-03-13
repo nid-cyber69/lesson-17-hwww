@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="demo"></h1>
+    <h1 id="demo1"></h1>
+    <h1 id="demo2"></h1>
+    <h1 id="demo3"></h1>
+
+    <button onclick="add()">add</button>
+    <button onclick="subtraction()">subtract</button>
+    <button onclick="multiplication()">multiplication</button>
+    <button onclick="division()">divide</button>
+
+    
+    <script>
+        var a= +prompt("enter number one:")
+        var b= +prompt("enter number two:")
+    
+
+        function add(){
+            var c= a+b
+            document.getElementById("demo").innerHTML=c
+        }
+
+        function subtraction(){
+            var d= a-b
+            document.getElementById("demo1").innerHTML=d
+        }
+
+        function division(){
+            var e= a/b
+            document.getElementById("demo2").innerHTML=e
+        }
+
+        function multiplication(){
+            var f= a*b
+            document.getElementById("demo3").innerHTML=f
+        }
+    
+    
+    
+    </script>
+</body>
+</html>
